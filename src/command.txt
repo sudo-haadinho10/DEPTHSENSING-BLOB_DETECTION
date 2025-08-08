@@ -1,0 +1,2 @@
+g++ -o main main.cpp function.cpp -Werror -Wall -O3 -I /usr/local/zed/include -I../inc -I /usr/include/opencv4 -I /usr/local/cuda/include -L /usr/local/zed/lib -L /usr/local/lib -lsl_zed  `pkg-config opencv4 --libs --cflags` -DHave_CUDA
+
